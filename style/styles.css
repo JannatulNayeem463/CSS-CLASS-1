@@ -1,0 +1,59 @@
+#blog1{
+    background-color: antiquewhite;
+}
+#title1{
+  color: lightcoral;
+  text-align: center;
+  font-size: 40px;
+
+}
+
+#title2{
+    color: blue;
+    text-align: center;
+    font-size: 40px;
+    
+  }
+#details1{
+    font-size: 30px;
+    color: cadetblue;
+    font-family: Playfair Display;
+}
+
+
+#details2{
+    font-size: 30px;
+    color: blueviolet;
+    font-family: Montserrat;
+    line-height: 150%;
+}
+#more1{
+    text-decoration: none;
+    width: 90px ;
+    height: 50px;
+    background-color: darkcyan;
+    color: white;
+    display: block;
+    text-align: center;
+    line-height:50px ;
+}
+
+#more2{
+    text-decoration: none;
+    width: 90px ;
+    height: 50px;
+    background-color:rgb(153, 160, 197);
+    color: black;
+    display: block;
+    text-align: center;
+    line-height:50px ;
+}
+
+
+#details1 span{
+    font-size: 70px;
+}
+
+#details2 span{
+    font-size: 70px;
+}
